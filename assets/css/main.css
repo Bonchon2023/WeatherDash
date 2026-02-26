@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* โทนสีและพื้นหลังสำหรับ UI Components */
+    --nav-bg: rgba(255, 255, 255, 0.1);
+    --nav-border: rgba(255, 255, 255, 0.2);
+    --nav-text: #ffffff;
+    
+    --primary-color: #3b82f6; 
+    --primary-hover: #2563eb; 
+    
+    --input-bg: rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* ปรับแต่ง Scrollbar แนวนอนให้ดูมินิมอล */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
